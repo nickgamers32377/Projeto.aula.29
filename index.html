@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suas Receitas</title>
+    <style>
+        /* Estilo básico para a página, você pode personalizar */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .header {
+            background-color: #fff;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #ddd;
+        }
+        .header img {
+            max-width: 150px; /* Ajuste o tamanho da logo */
+        }
+        .container {
+            max-width: 960px;
+            margin: auto;
+            padding: 20px;
+            text-align: center; /* Centraliza o conteúdo da página inicial */
+        }
+        .button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #a94442;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+        }
+        .button:hover {
+            background-color: #8c3b3a;
+        }
+        .recipe-card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: left; /* Alinha o texto das receitas à esquerda */
+        }
+        .recipe-card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        .recipe-card h2 {
+            color: #a94442; /* Cor inspirada na logo */
+        }
+        .recipe-card ul, .recipe-card ol {
+            line-height: 1.6;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: #fff;
+            margin-top: 20px;
+        }
+        /* Estilo para o menu de navegação */
+        nav ul {
+            list-style-type: none; /* Remove as bolinhas da lista */
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #a94442; /* Cor de fundo inspirada na logo */
+        }
+        nav li {
+            float: left; /* Alinha os itens do menu horizontalmente */
+        }
+        nav li a {
+            display: block; /* Garante que toda a área do link seja clicável */
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none; /* Remove o sublinhado dos links */
+        }
+        nav li a:hover {
+            background-color: #8c3b3a; /* Cor de fundo ao passar o mouse */
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.facebook.com%2Fsuasreceitas.loja%2F&psig=AOvVaw3Lk-I9KosYlFvztt1tq-dE&ust=1759266922266000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCPCa89bR-o8DFQAAAAAdAAAAABAE" alt="Logo Suas Receitas">
+        <h1>Suas Receitas</h1>
+        <p>Receitas deliciosas para o seu dia a dia!</p>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#receitas">Receitas</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container" id="inicio">
+        <h2>Bem-vindo(a) ao Suas Receitas!</h2>
+        <p>Descubra e prepare pratos incríveis para você e sua família.</p>
+        <a href="#receitas" class="button">Ver Receitas</a>
+    </div>
+
+    <div class="container" id="receitas">
+        
+        <div class="recipe-card">
+            <img src="https://via.placeholder.com/600x400" alt="Imagem da receita">
+            <h2>Bolo de Cenoura com Cobertura de Chocolate</h2>
+            <h3>Ingredientes</h3>
+            <ul>
+                <li>1/2 xícara (chá) de óleo</li>
+                <li>3 cenouras médias raladas</li>
+                <li>4 ovos</li>
+                <li>2 xícaras (chá) de açúcar</li>
+                <li>2 e 1/2 xícaras (chá) de farinha de trigo</li>
+                <li>1 colher (sopa) de fermento em pó</li>
+            </ul>
+            <h3>Modo de Preparo</h3>
+            <ol>
+                <li>No liquidificador, bata a cenoura, os ovos e o óleo.</li>
+                <li>Adicione o açúcar e bata por mais 5 minutos.</li>
+                <li>Em uma tigela, coloque a farinha de trigo e o fermento.</li>
+                <li>Misture o que foi batido no liquidificador com a farinha e o fermento.</li>
+                <li>Asse em forno médio (180°C) por 40 minutos.</li>
+            </ol>
+        </div>
+
+        <div class="recipe-card">
+            <img src="https://via.placeholder.com/600x400" alt="Imagem da receita">
+            <h2>Outra Receita Deliciosa</h2>
+            <h3>Ingredientes</h3>
+            <ul>
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+            </ul>
+            <h3>Modo de Preparo</h3>
+            <ol>
+                <li>Passo 1</li>
+                <li>Passo 2</li>
+                <li>Passo 3</li>
+            </ol>
+        </div>
+
+    </div>
+    
+    <div class="container" id="sobre">
+        <h2>Sobre Nós</h2>
+        <p>Somos apaixonados por culinária e queremos compartilhar nossas melhores receitas com você!</p>
+    </div>
+    
+    <div class="container" id="contato">
+        <h2>Contato</h2>
+        <p>Entre em contato conosco por e-mail: contato@suasreceitas.com</p>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Suas Receitas. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
